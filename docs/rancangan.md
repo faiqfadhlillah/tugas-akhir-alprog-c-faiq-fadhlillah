@@ -1,2 +1,2 @@
 ## Flowchart
-![Flowchart Program](assets/FLOWCHART AKHIR-1.png)
+![Flowchart Program](assets/FLOWCHART%20AKHIR-1.png)
