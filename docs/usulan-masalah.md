@@ -1,4 +1,4 @@
-Usulan Masalah: Pengelola Daftar Rencana Belanja Mingguan
+## Usulan Masalah: Pengelola Daftar Rencana Belanja Mingguan
 
 1. Masalah & Calon Pengguna
 
@@ -11,7 +11,7 @@ Berdasarkan masalah pribadi saat menyusun daftar belanja mingguan, catatan belan
 3. Solusi & Batasan
 
 - Solusi: Program terminal bahasa C untuk melihat daftar belanja wajib atau menambahkan daftar belanja baru, mengurutkan item berdasarkan prioritas (1 sampai 3), menghitung total harga serta mengecek batas anggaran mingguan (Rp700.000), dan mencari nama barang tertentu.
-- Batasan: Berjalan di terminal tanpa database, harga berupa estimasi input pengguna (bukan harga pasar realtime), dan difokuskan hanya pada satu siklus belanja mingguan.
+- Batasan: Berjalan di terminal tanpa database, saat mencari barang nama barang harus sesuai persis dengan nama barang yang di input, harga berupa estimasi input pengguna (bukan harga pasar realtime), dan difokuskan hanya pada satu siklus belanja mingguan.
 
 4. Rencana Data, Sorting, dan Searching
 
