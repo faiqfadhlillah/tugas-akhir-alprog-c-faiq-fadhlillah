@@ -6,7 +6,7 @@ Saat belanja mingguan, pengeluaran sering melewati anggaran karena estimasi biay
 
 2. Bukti Konteks
 
-Berdasarkan masalah pribadi saat menyusun daftar belanja mingguan, catatan belanja sering dibuat tidak berurutan sehingga potensi melebihi anggaran baru terlihat saat dihitung belakangan, dan tingkat prioritas item belum dipilah dengan jelas.
+Berdasarkan masalah pribadi dan beberapa teman mahasiswa saat menyusun daftar belanja mingguan, catatan belanja sering dibuat tidak berurutan sehingga potensi melebihi anggaran baru terlihat saat dihitung belakangan, dan tingkat prioritas item belum dipilah dengan jelas, selama ini pencatatan daftar belanja biasanya dilakukan di handphone secara manual yang memerlukan waktu yang lama untuk menghitung total dan saat mencari nama barang yang ingin dibeli.
 
 3. Solusi & Batasan
 
