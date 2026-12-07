@@ -25,3 +25,4 @@
 - Menambahkan fungsi yang dimana outputnya dapat sesuai dengan masalah yang ada.
 - Menyelesaikan kendala error yang muncul di program.
 - Menambahkan isi laporan. 
+- Mengupload codingan ke github.
