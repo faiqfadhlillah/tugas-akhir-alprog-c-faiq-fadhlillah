@@ -16,9 +16,12 @@
 - Mengecek alur flowchart.
 - Mengisi catatan proses.
 - Mengupdate perubahan terbaru kedalam repository github.
+- Membuat survey agar program dapat sesuai dengan masalah yang ada.
 - Memulai membuat program bahasa C.
 
 # 7/12/2026
 - Menambahkan penjelasan rancangan.
-- Membuat survey 
+- Melihat survey.
+- Menambahkan fungsi yang dimana outputnya dapat sesuai dengan masalah yang ada.
 - Menyelesaikan kendala error yang muncul di program.
+- Menambahkan isi laporan. 
