@@ -1,6 +1,6 @@
 # Manajemen Daftar Belanja Prioritas berbasis Terminal
 
-*Nama:* Fa'iq Fadhlillah *Kelas:* [Isi Kelas Anda, misal: 1A / 1B]
+*Nama:* Fa'iq Fadhlillah Saputra *Kelas:* 1B
 
 ## Ringkasan Masalah
 Banyak individu yang kesulitan mengatur daftar belanja kebutuhan harian maupun bulanan ketika catatan dicatat secara acak tanpa urutan prioritas. Akibatnya, barang kebutuhan utama berisiko terlewat atau total pengeluaran melewati batas anggaran yang telah direncanakan.
