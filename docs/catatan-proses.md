@@ -17,3 +17,8 @@
 - Mengisi catatan proses.
 - Mengupdate perubahan terbaru kedalam repository github.
 - Memulai membuat program bahasa C.
+
+# 7/12/2026
+- Menambahkan penjelasan rancangan.
+- Membuat survey 
+- Menyelesaikan kendala error yang muncul di program.
