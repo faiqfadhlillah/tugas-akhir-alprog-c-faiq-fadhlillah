@@ -26,3 +26,7 @@
 - Menyelesaikan kendala error yang muncul di program.
 - Menambahkan isi laporan. 
 - Mengupload codingan ke github.
+- Github dan vs code tiba-tiba terputus.
+- Melanjutkan isi repository langsung di github.
+- Membuat isi pengujian.
+- Mulai mengisi readme.
