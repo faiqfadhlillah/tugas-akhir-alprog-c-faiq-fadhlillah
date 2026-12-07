@@ -30,3 +30,5 @@
 - Melanjutkan isi repository langsung di github.
 - Membuat isi pengujian.
 - Mulai mengisi readme.
+- Mengupload readme terbaru.
+- Mulai membuat video penjelasan.
