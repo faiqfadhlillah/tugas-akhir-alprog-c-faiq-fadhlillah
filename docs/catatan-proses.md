@@ -36,3 +36,6 @@
 # 8/12/2026
 - Menambahkan isi readme.
 - Memeriksa semua isi agar sesuai dengan penugasan.
+- Menambahkan isi dari penggunaan ai.
+- Mengupload video ke instagram.
+- Selesai.
