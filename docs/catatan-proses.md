@@ -32,3 +32,6 @@
 - Mulai mengisi readme.
 - Mengupload readme terbaru.
 - Mulai membuat video penjelasan.
+
+# 8/12/2026
+- Menambahkan isi readme.
