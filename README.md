@@ -5,10 +5,10 @@ Nama: Fa'iq Fadhlillah Saputra
 Kelas: 1B
 
 ## Ringkasan Masalah
-Banyak individu yang kesulitan mengatur daftar belanja kebutuhan harian maupun bulanan ketika catatan dicatat secara acak tanpa urutan prioritas. Akibatnya, barang kebutuhan utama berisiko terlewat atau total pengeluaran melewati batas anggaran yang telah direncanakan.
+Banyak individu yang kesulitan mengatur daftar belanja kebutuhan harian, mingguan maupun bulanan ketika catatan dicatat secara acak tanpa urutan prioritas. Akibatnya, barang kebutuhan utama berisiko terlewat atau total pengeluaran melewati batas anggaran yang telah direncanakan.
 
 ## Calon Pengguna
-Mahasiswa, anak kos, atau individu yang mengatur belanja kebutuhan mingguan secara mandiri.
+Mahasiswa, anak kos, atau individu yang mengatur belanja kebutuhan secara mandiri.
 
 ## Solusi
 Program menyediakan daftar belanja bawaan yang sudah pasti dibeli maupun fitur penambahan barang baru, lalu mengurutkannya berdasarkan prioritas (1–3) dan harga (tertinggi ke terendah pada prioritas yang sama). Program juga menghitung total harga, menampilkan peringatan jika melebihi batas anggaran Rp700.000, serta menyediakan fitur pencarian barang berdasarkan nama.
