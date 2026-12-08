@@ -35,3 +35,4 @@
 
 # 8/12/2026
 - Menambahkan isi readme.
+- Memeriksa semua isi agar sesuai dengan penugasan.
