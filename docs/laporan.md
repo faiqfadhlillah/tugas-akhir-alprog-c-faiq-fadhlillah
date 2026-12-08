@@ -39,5 +39,10 @@ Program memiliki 5 fungsi buatan sendiri di luar main:
 
 - cariBarang berfungsi mencari barang berdasarkan nama dengan menggunakan perbandingan karakter secara langsung dan menampilkan detail barang jika ditemukan atau pesan tidak ditemukan jika tidak ada.
 
+# Algoritma Sorting dan Searching
+
+- Bubble Sort: Dipilih karena kapasitas data daftar belanja mingguan tergolong kecil (maksimal 100 item). Selain itu, Bubble Sort memudahkan penerapan dua kriteria pengurutan sekaligus (mengurutkan prioritas 1–3 terlebih dahulu, lalu mengurutkan harga tertinggi ke terendah jika prioritasnya sama) sambil menjaga sinkronisasi pertukaran indeks pada tiga array paralel (nama, prioritas, dan harga).
+- **Linear Search:** Dipilih karena data di dalam array diurutkan berdasarkan prioritas dan harga, bukan berdasarkan abjad nama barang. Dengan Linear Search, pencarian nama barang tetap dapat dilakukan secara langsung tanpa perlu mengubah urutan prioritas yang sudah tersusun.
+
 # Laporan
 Saya sudah menguji program untuk membuat daftar belanja yang dapat mengurutkan sesuai skala prioritas 1-3 dan diurutkan kembali sesuai harga dari yang tertinggi ke yang terendah, hasil ujinya adalah program dapat dijalankan sesuai keinginan pengguna.
