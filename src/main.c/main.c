@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include <string.h>
 
 void muatListPasti(
     char nama[][60],
@@ -19,8 +18,12 @@ void muatListPasti(
 
     int i;
     for (i = 0; i < 5 && i < 100; i++) {
-        strncpy(nama[i], awalNama[i], 59);
-        nama[i][59] = '\0';
+        int k = 0;
+        while (k < 59 && awalNama[i][k] != '\0') {
+            nama[i][k] = awalNama[i][k];
+            k++;
+        }
+        nama[i][k] = '\0';
         prioritas[i] = awalPrioritas[i];
         harga[i] = awalHarga[i];
     }
@@ -150,7 +153,17 @@ void cariBarangLinearSearch(
     int ketemu = 0;
 
     for (i = 0; i < jumlahItem; i++) {
-        if (strcmp(nama[i], target) == 0) {
+        int k = 0;
+        int sama = 1;
+        while (nama[i][k] != '\0' || target[k] != '\0') {
+            if (nama[i][k] != target[k]) {
+                sama = 0;
+                break;
+            }
+            k++;
+        }
+
+        if (sama) {
             printf("Ditemukan -> Nama: %s | Prioritas: %d | Harga: %d\n",
                    nama[i], prioritas[i], harga[i]);
             ketemu = 1;
