@@ -142,7 +142,7 @@ void tambahDaftarBelanja(
     tampilkanDaftarDanTotal(nama, prioritas, harga, *jumlahItem);
 }
 
-void cariBarangLinearSearch(
+void cariBarang(
     char nama[][60],
     int prioritas[],
     int harga[],
@@ -210,7 +210,7 @@ int main() {
             char cariNama[60];
             printf("Masukkan nama barang yang dicari: ");
             scanf(" %59s", cariNama);
-            cariBarangLinearSearch(nama, prioritas, harga, jumlahItem, cariNama);
+            cariBarang(nama, prioritas, harga, jumlahItem, cariNama);
         } else if (aksiLanjutan == 2) {
             tambahDaftarBelanja(nama, prioritas, harga, &jumlahItem);
         } else if (aksiLanjutan == 0) {
