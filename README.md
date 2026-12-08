@@ -5,7 +5,7 @@ Nama: Fa'iq Fadhlillah Saputra
 Kelas: 1B
 
 ## Ringkasan Masalah
-Banyak individu yang kesulitan mengatur daftar belanja kebutuhan harian, mingguan maupun bulanan ketika catatan dicatat secara acak tanpa urutan prioritas. Akibatnya, barang kebutuhan utama berisiko terlewat atau total pengeluaran melewati batas anggaran yang telah direncanakan.
+Banyak individu yang kesulitan mengatur daftar belanja kebutuhan mingguan maupun harian ketika catatan dicatat secara acak tanpa urutan prioritas. Akibatnya, barang kebutuhan utama berisiko terlewat atau total pengeluaran melewati batas anggaran yang telah direncanakan.
 
 ## Calon Pengguna
 Mahasiswa, anak kos, atau individu yang mengatur belanja kebutuhan secara mandiri.
