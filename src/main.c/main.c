@@ -7,7 +7,7 @@ void muatListPasti(
     int harga[],
     int *jumlahItem
 ) {
-    const char *awalNama[5] = {
+    char *awalNama[5] = {
         "Beras",
         "Telur",
         "Minyak",
@@ -140,11 +140,11 @@ void tambahDaftarBelanja(
 }
 
 void cariBarangLinearSearch(
-    const char nama[][60],
-    const int prioritas[],
-    const int harga[],
+    char nama[][60],
+    int prioritas[],
+    int harga[],
     int jumlahItem,
-    const char target[]
+    char target[]
 ) {
     int i;
     int ketemu = 0;
