@@ -98,7 +98,7 @@ Terima kasih sudah menggunakan terminal ini semoga membantu :)
 * [Pernyataan Penggunaan AI](docs/penggunaan-ai.md)
 
 ## Link Video Presentasi
-* [Tonton Video Presentasi di Instagram](-)
+* [Tonton Video Presentasi di Instagram](https://www.instagram.com/reel/DgsN-UrBkaq/?jplx=YXYxaDcwNDFoNWVr)
 
 ## Keterbatasan Program
 * Program berjalan di terminal tanpa penyimpanan permanen ke file eksternal (data daftar belanja hanya disimpan sementara di memori/RAM dan akan hilang setelah program ditutup).
