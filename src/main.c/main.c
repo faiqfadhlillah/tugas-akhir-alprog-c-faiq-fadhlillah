@@ -37,8 +37,8 @@ void urutkanBubble(
     int jumlahItem
 ) {
     int i, j, k;
-    int tempPrioritas, tempHarga;
-    char tempNama[60];
+    int sementaraPrioritas, sementaraHarga;
+    char sementaraNama[60];
 
     for (i = 0; i < jumlahItem - 1; i++) {
         for (j = 0; j < jumlahItem - 1 - i; j++) {
@@ -52,26 +52,26 @@ void urutkanBubble(
             }
 
             if (perluTukar) {
-                tempPrioritas = prioritas[j];
+                sementaraPrioritas = prioritas[j];
                 prioritas[j] = prioritas[j + 1];
-                prioritas[j + 1] = tempPrioritas;
+                prioritas[j + 1] = sementaraPrioritas;
 
-                tempHarga = harga[j];
+                sementaraHarga = harga[j];
                 harga[j] = harga[j + 1];
-                harga[j + 1] = tempHarga;
+                harga[j + 1] = sementaraHarga;
 
                 for (k = 0; k < 59 && nama[j][k] != '\0'; k++) {
-                    tempNama[k] = nama[j][k];
+                    sementaraNama[k] = nama[j][k];
                 }
-                tempNama[k] = '\0';
+                sementaraNama[k] = '\0';
 
                 for (k = 0; k < 59 && nama[j + 1][k] != '\0'; k++) {
                     nama[j][k] = nama[j + 1][k];
                 }
                 nama[j][k] = '\0';
 
-                for (k = 0; k < 59 && tempNama[k] != '\0'; k++) {
-                    nama[j + 1][k] = tempNama[k];
+                for (k = 0; k < 59 && sementaraNama[k] != '\0'; k++) {
+                    nama[j + 1][k] = sementaraNama[k];
                 }
                 nama[j + 1][k] = '\0';
             }
