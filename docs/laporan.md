@@ -37,7 +37,7 @@ Program memiliki 5 fungsi buatan sendiri di luar main:
 
 - tambahDaftarBelanja berfungsi meminta jumlah barang yang ingin ditambah, memvalidasi batas jumlah agar tidak melampaui kapasitas array, membaca input nama, prioritas, dan harga tiap barang, lalu menampilkan kembali daftar dan totalnya.
 
-- cariBarang berfungsi mencari barang berdasarkan nama dengan linear search menggunakan perbandingan karakter secara langsung dan menampilkan detail barang jika ditemukan atau pesan tidak ditemukan jika tidak ada.
+- cariBarang berfungsi mencari barang berdasarkan nama dengan menggunakan perbandingan karakter secara langsung dan menampilkan detail barang jika ditemukan atau pesan tidak ditemukan jika tidak ada.
 
 # Laporan
 Saya sudah menguji program untuk membuat daftar belanja yang dapat mengurutkan sesuai skala prioritas 1-3 dan diurutkan kembali sesuai harga dari yang tertinggi ke yang terendah, hasil ujinya adalah program dapat dijalankan sesuai keinginan pengguna.
