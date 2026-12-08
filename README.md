@@ -26,7 +26,7 @@ Program berjalan di terminal tanpa penyimpanan permanen ke file eksternal (data 
   - `void cariBarangLinearSearch(const char nama[][60], const int prioritas[], const int harga[], int jumlahItem, const char target[])`
 - Penyimpanan Data & Array (`src/main.c` - di dalam `main()`): Menggunakan array paralel berkapasitas `100` data (`char nama[100][60]`, `int prioritas[100]`, dan `int harga[100]`) beserta variabel `jumlahItem` yang diperbarui melalui pointer.
 - Sorting (`src/main.c` - di dalam `urutkanBubble()`): Mengurutkan daftar belanja menggunakan algoritma *Bubble Sort* secara menaik berdasarkan nilai prioritas (`1` ke `3`), dan apabila prioritasnya sama maka diurutkan menurun berdasarkan harga tertinggi ke terendah.
-- Searching (`src/main.c` - di dalam `cariBarangLinearSearch()`): Mencari barang berdasarkan kecocokan nama menggunakan algoritma *Linear Search* dengan perbandingan string `strcmp()`.
+- Searching (`src/main.c` - di dalam `cariBarangLinearSearch()`): Mencari barang berdasarkan kecocokan nama menggunakan algoritma *Linear Search* dengan membandingkan karakter secara langsung pada array.
 
 ## Compiler / Lingkungan Pengujian
 - *Sistem Operasi:* Windows 10 (64-bit)
@@ -37,7 +37,7 @@ Program berjalan di terminal tanpa penyimpanan permanen ke file eksternal (data 
 Buka terminal pada folder utama proyek, lalu jalankan perintah berikut:
 ```bash
 cd src
-gcc main.c -o main.exetest
+gcc main.c -o main.exe
 ```
 ## Cara Menjalankan
 Setelah proses kompilasi berhasil, jalankan program melalui terminal dengan perintah:
@@ -107,4 +107,3 @@ Terima kasih sudah menggunakan terminal ini semoga membantu :)
 
 ## Sumber Pustaka / Kode yang Digunakan
 * `<stdio.h>` — Pustaka standar bahasa C untuk operasi input dan output (`printf`, `scanf`).
-* `<string.h>` — Pustaka standar bahasa C untuk manipulasi dan perbandingan string (`strncpy`, `strcmp`).
