@@ -7,8 +7,8 @@ Pada rancangan dan implementasi program ini, penyimpanan data tidak menggunakan 
 
 - char nama[100][60]: Array 2 dimensi untuk menyimpan nama setiap barang (maksimal 59 karakter).
 - int prioritas[100]: Array 1 dimensi untuk menyimpan tingkat urgensi pembelian (1 = Tinggi, 2 = Sedang, 3 = Rendah).
-- int harga[100]`: Array 1 dimensi untuk menyimpan harga masing-masing barang (dalam Rupiah).
-- int jumlahItem`: Variabel pencatat jumlah barang yang tersimpan di dalam array.
+- int harga[100]: Array 1 dimensi untuk menyimpan harga masing-masing barang (dalam Rupiah).
+- int jumlahItem: Variabel pencatat jumlah barang yang tersimpan di dalam array.
 
 ## Pembagian Fungsi
 
@@ -23,7 +23,7 @@ Selain fungsi utama main() yang mengatur alur menu awal dan perulangan aksi lanj
 4. tambahDaftarBelanja(char nama[][60], int prioritas[], int harga[], int *jumlahItem)
    Meminta pengguna memasukkan jumlah dan detail barang baru (nama, prioritas, dan harga), memvalidasi jumlah penambahan agar tidak kurang dari 1 atau melebihi sisa kapasitas array, lalu menampilkan daftar terbaru.
 5. cariBarang(char nama[][60], int prioritas[], int harga[], int jumlahItem, char target[])
-   Melakukan pencarian nama barang secara sekuensial (*Linear Search*) dengan membandingkan karakter demi karakter, lalu menampilkan detail prioritas dan harga apabila barang ditemukan.
+   Melakukan pencarian nama barang secara sekuensial (Linear Search) dengan membandingkan karakter demi karakter, lalu menampilkan detail prioritas dan harga apabila barang ditemukan.
 
 ## Kendala dan Upaya Perbaikan
 
